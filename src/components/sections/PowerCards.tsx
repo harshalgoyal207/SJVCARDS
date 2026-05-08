@@ -145,10 +145,14 @@ export default function PowerCards() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1, ease: [0.16, 1, 0.3, 1] }}
-              whileHover={{ y: -15 }}
+              whileHover={{ 
+                y: -15,
+                scale: 1.02,
+                transition: { duration: 0.3 }
+              }}
               className="group cursor-pointer"
             >
-              <div className={`relative aspect-[3/4] rounded-3xl overflow-hidden mb-6 shadow-xl transition-all duration-500 group-hover:shadow-2xl`}>
+              <div className={`relative aspect-[3/4] rounded-3xl overflow-hidden mb-6 shadow-xl transition-all duration-500 group-hover:shadow-[0_20px_50px_rgba(0,0,0,0.2)]`}>
                 <div className={`absolute inset-0 bg-gradient-to-br ${card.color} opacity-0 group-hover:opacity-20 transition-opacity duration-500`} />
                 <img 
                   src={card.image} 

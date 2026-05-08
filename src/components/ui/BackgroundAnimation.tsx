@@ -6,22 +6,22 @@ import gsap from "gsap";
 /* 3 rows × 4 cards = 12 cards, evenly spaced across the screen */
 const cardSlots = [
   // ---- ROW 1 (top) ----
-  { src: "/assets/cards/SOURAV.png",    left: "5%",  top: "5%",  rot: -8  },
-  { src: "/assets/cards/PIYUSH.png",    left: "28%", top: "8%",  rot: 5   },
-  { src: "/assets/cards/KUNALI.png",    left: "55%", top: "4%",  rot: -12 },
-  { src: "/assets/cards/SAHIL.png",     left: "80%", top: "7%",  rot: 10  },
+  { src: "/assets/cards/SOURAV.png",    left: "3%",  top: "5%",  rot: -8  },
+  { src: "/assets/cards/PIYUSH.png",    left: "18%", top: "8%",  rot: 5   },
+  { src: "/assets/cards/KUNALI.png",    left: "78%", top: "4%",  rot: -12 },
+  { src: "/assets/cards/SAHIL.png",     left: "92%", top: "7%",  rot: 10  },
 
   // ---- ROW 2 (middle) ----
-  { src: "/assets/cards/CHACHAJI.png",  left: "8%",  top: "38%", rot: 12  },
-  { src: "/assets/cards/AMMA.png",      left: "30%", top: "42%", rot: -6  },
-  { src: "/assets/cards/OREO.png",      left: "58%", top: "36%", rot: 15  },
-  { src: "/assets/cards/DADA.png",      left: "82%", top: "40%", rot: -10 },
+  { src: "/assets/cards/CHACHAJI.png",  left: "5%",  top: "38%", rot: 12  },
+  { src: "/assets/cards/AMMA.png",      left: "20%", top: "42%", rot: -6  },
+  { src: "/assets/cards/OREO.png",      left: "76%", top: "36%", rot: 15  },
+  { src: "/assets/cards/DADA.png",      left: "93%", top: "40%", rot: -10 },
 
   // ---- ROW 3 (bottom) ----
-  { src: "/assets/cards/AVANTIKA.png",  left: "6%",  top: "72%", rot: -14 },
-  { src: "/assets/cards/BADE PAPA.png", left: "32%", top: "75%", rot: 8   },
-  { src: "/assets/cards/CHACHIJI.png",  left: "56%", top: "70%", rot: -10 },
-  { src: "/assets/cards/BADI MUMMY.png",left: "83%", top: "74%", rot: 12  },
+  { src: "/assets/cards/AVANTIKA.png",  left: "2%",  top: "72%", rot: -14 },
+  { src: "/assets/cards/BADE PAPA.png", left: "19%", top: "75%", rot: 8   },
+  { src: "/assets/cards/CHACHIJI.png",  left: "77%", top: "70%", rot: -10 },
+  { src: "/assets/cards/BADI MUMMY.png",left: "91%", top: "74%", rot: 12  },
 ];
 
 export default function BackgroundAnimation() {

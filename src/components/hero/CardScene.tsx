@@ -27,7 +27,7 @@ function Card({ image, position = [0, 0, 0], rotation = [0, 0, 0] }: Card3DProps
   return (
     <Float speed={2} rotationIntensity={0.5} floatIntensity={1}>
       <mesh ref={meshRef} position={position} rotation={rotation}>
-        <planeGeometry args={[3, 4.5]} />
+        <planeGeometry args={[2.5, 3.75]} />
         <meshStandardMaterial map={texture} transparent={true} side={THREE.DoubleSide} />
       </mesh>
     </Float>
@@ -46,8 +46,9 @@ export default function CardScene({ cards }: { cards: string[] }) {
         <Card 
           key={i} 
           image={img} 
-          position={[i * 2 - (cards.length - 1), 0, -i]} 
-          rotation={[0, 0, 0]}
+          // Move group to the extreme right (x=8.5) and push back (z=-5)
+          position={[i * 1.2 + 8.5, 0.5, -i * 2 - 5]} 
+          rotation={[0, -0.4, 0]}
         />
       ))}
     </>

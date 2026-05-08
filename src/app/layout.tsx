@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Bebas_Neue, Anton, Poppins, Montserrat } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/ui/SmoothScroll";
+import Preloader from "@/components/ui/Preloader";
 
 const bebas = Bebas_Neue({
   weight: "400",
@@ -42,7 +43,7 @@ export default function RootLayout({
       <body
         className={`${bebas.variable} ${anton.variable} ${poppins.variable} ${montserrat.variable} min-h-full font-poppins`}
       >
-
+        <Preloader />
         <SmoothScroll>
           <main>{children}</main>
         </SmoothScroll>

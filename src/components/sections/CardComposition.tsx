@@ -29,37 +29,41 @@ export default function CardComposition() {
               key={i}
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
+              whileHover={{ y: -10, scale: 1.05 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="relative p-10 bg-white rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 group"
+              className="relative p-10 bg-white rounded-3xl shadow-sm hover:shadow-xl transition-all duration-500 group cursor-default"
             >
               <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 bg-foreground text-background flex items-center justify-center rounded-2xl text-4xl font-bebas group-hover:bg-sourav transition-colors">
                 {item.count}
               </div>
-              <h3 className="mt-8 text-2xl font-bebas tracking-wide">{item.label}</h3>
+              <h3 className="mt-8 text-2xl font-bebas tracking-wide group-hover:text-sourav transition-colors">{item.label}</h3>
               <p className="mt-4 text-sm font-poppins opacity-50 uppercase tracking-widest">{item.desc}</p>
             </motion.div>
           ))}
         </div>
 
-        <div className="mt-32 p-12 bg-white rounded-[40px] border border-foreground/5 max-w-5xl mx-auto shadow-2xl">
+        <motion.div 
+          whileHover={{ scale: 1.02 }}
+          className="mt-32 p-12 bg-white rounded-[40px] border border-foreground/5 max-w-5xl mx-auto shadow-2xl transition-all duration-500"
+        >
           <div className="flex flex-col md:flex-row items-center justify-around gap-12">
-            <div className="text-center">
-              <p className="text-8xl font-bebas leading-none">124</p>
+            <motion.div whileHover={{ scale: 1.1 }} className="text-center cursor-default group">
+              <p className="text-8xl font-bebas leading-none group-hover:text-sourav transition-colors">124</p>
               <p className="font-montserrat font-bold tracking-[0.3em] opacity-40">TOTAL CARDS</p>
-            </div>
+            </motion.div>
             <div className="h-[2px] w-20 bg-foreground/10 rotate-90 hidden md:block" />
-            <div className="text-center">
-              <p className="text-8xl font-bebas leading-none">76</p>
+            <motion.div whileHover={{ scale: 1.1 }} className="text-center cursor-default group">
+              <p className="text-8xl font-bebas leading-none group-hover:text-sourav transition-colors">76</p>
               <p className="font-montserrat font-bold tracking-[0.3em] opacity-40">NUMBERS</p>
-            </div>
+            </motion.div>
             <div className="h-[2px] w-20 bg-foreground/10 rotate-90 hidden md:block" />
-            <div className="text-center">
-              <p className="text-8xl font-bebas leading-none">48</p>
+            <motion.div whileHover={{ scale: 1.1 }} className="text-center cursor-default group">
+              <p className="text-8xl font-bebas leading-none group-hover:text-sourav transition-colors">48</p>
               <p className="font-montserrat font-bold tracking-[0.3em] opacity-40">POWERS</p>
-            </div>
+            </motion.div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );
