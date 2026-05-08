@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sourav: #ff0000;
+  --color-piyush: #facc15;
+  --color-kunali: #3b82f6;
+  --color-sahil: #22c55e;
+  --color-oreo: #111111;
+  
+  --font-bebas: var(--font-bebas);
+  --font-anton: var(--font-anton);
+  --font-poppins: var(--font-poppins);
+  --font-montserrat: var(--font-montserrat);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  
+  --sourav-gradient: linear-gradient(135deg, #ff0000, #ff4d4d);
+  --piyush-gradient: linear-gradient(135deg, #facc15, #fef08a);
+  --kunali-gradient: linear-gradient(135deg, #3b82f6, #60a5fa);
+  --sahil-gradient: linear-gradient(135deg, #22c55e, #4ade80);
+  --oreo-gradient: linear-gradient(135deg, #111111, #333333);
+  --rainbow-gradient: linear-gradient(90deg, #ff0000, #facc15, #3b82f6, #22c55e, #ff00ff);
+}
+
+html {
+  scroll-behavior: initial;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-image: var(--rainbow-gradient);
+}
+
+/* GPU Acceleration */
+.gpu {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
